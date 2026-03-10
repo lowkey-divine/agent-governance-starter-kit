@@ -1,0 +1,5 @@
+node_modules/
+.state/
+*.tmp
+.DS_Store
+.env
