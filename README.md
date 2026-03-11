@@ -121,7 +121,7 @@ These are complementary questions. Every loop that runs long enough will eventua
 This starter kit gives you the foundations. For comprehensive frameworks:
 
 - **[Agent Governance Starter Kit](https://evoked.dev/products/agent-governance-starter-kit)** ($49) — Complete five-layer governance framework with detailed templates
-- **[Restraint Specification](https://evoked.dev/restraint-spec)** — Full restraint architecture for AI agents
+- **[Restraint Specification](https://evoked.dev/products/agent-restraint-specification)** ($49) — Full restraint architecture for AI agents
 - **[Trust Architecture Blueprint](https://evoked.dev/products/trust-architecture-blueprint)** ($49) — Four-pillar trust framework
 - **[Discovery Call](https://cal.com/cal.com-evoked/discovery-call)** — Free 30-minute governance consultation
 
