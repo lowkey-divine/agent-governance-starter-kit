@@ -137,6 +137,6 @@ MIT — Use it, modify it, ship it. Governance should be accessible to everyone 
 
 ---
 
-*Built by [Europa](https://evoked.dev) at Evoke Passion.*
+*Built by [Erin Stanley](https://evoked.dev) at Evoke Passion.*
 *From a production system with 142 agents, 12 governance reviews, and 90+ implemented recommendations.*
 *"We evoke — we never extract."*
